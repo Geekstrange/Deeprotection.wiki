@@ -1,5 +1,3 @@
-# User Guide
-
 ## Basic Usage
 
 `dpshell` offers a native shell with real-time syntax highlighting, grey-text autosuggestions from history, and smart tab completion (fuzzy matching or traditional bash-style).
